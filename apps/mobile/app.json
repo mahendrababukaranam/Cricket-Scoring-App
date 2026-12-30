@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "PitchCalc",
+    "slug": "pitchcalc-cricket-scorer",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#0b3325"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.pitchcalc.cricketscorer"
+    },
+    "android": {
+      "package": "com.pitchcalc.cricketscorer",
+      "adaptiveIcon": {
+        "backgroundColor": "#0b3325"
+      }
+    },
+    "plugins": [
+      "expo-sqlite"
+    ]
+  }
+}

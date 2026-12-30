@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+apps/mobile/node_modules/
+
+# Build outputs
+dist/
+.next/
+out/
+*.tsbuildinfo
+
+# Local env & secrets (never commit credentials!)
+.env
+.env.*
+!.env.example
+
+# Local dev database store
+apps/api/data/
+
+# Temp archives / OS / IDE
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

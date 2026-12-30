@@ -1,0 +1,116 @@
+:root {
+  --pitch-950: #062118;
+  --pitch-900: #0b3325;
+  --pitch-700: #156247;
+  --pitch-800: #0f4734;
+}
+
+body {
+  background-color: #f3f6f4;
+  color: #102019;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.pitch-navbar {
+  background: var(--pitch-900);
+}
+
+.brand-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #22c55e, #0f766e);
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 800;
+}
+
+.pitch-hero {
+  background: linear-gradient(135deg, var(--pitch-950) 0%, var(--pitch-900) 55%, var(--pitch-700) 100%);
+}
+
+.btn-pitch {
+  background-color: var(--pitch-700);
+  border-color: var(--pitch-700);
+  color: #fff;
+}
+
+.btn-pitch:hover,
+.btn-pitch:focus {
+  background-color: var(--pitch-800);
+  border-color: var(--pitch-800);
+  color: #fff;
+}
+
+.free-hit-pill {
+  display: inline-block;
+  background: #f59e0b;
+  color: #111827;
+  font-weight: 900;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  animation: fhPulse 1.6s ease-in-out infinite;
+}
+
+@keyframes fhPulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+.ball-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 36px;
+  height: 36px;
+  padding: 0 0.45rem;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  border: 1.5px solid transparent;
+}
+
+.ball-dot { background: #eef2f0; color: #475569; border-color: #cbd5e1; }
+.ball-run { background: #e1f4ec; color: #0f4734; border-color: #86efac; }
+.ball-four { background: #e0f2fe; color: #0369a1; border-color: #38bdf8; }
+.ball-six { background: #fef3c7; color: #b45309; border-color: #f59e0b; }
+.ball-wicket { background: #dc2626; color: #fff; border-color: #991b1b; }
+.ball-extra { background: #f3e8ff; color: #6d28d9; border-color: #c4b5fd; }
+.ball-bye { background: #ccfbf1; color: #0f766e; border-color: #5eead4; }
+
+.score-btn {
+  height: 60px;
+  border-radius: 14px;
+  font-size: 1.4rem;
+  font-weight: 900;
+  border: 2px solid #d8e2dc;
+  background: #fff;
+  color: #102019;
+}
+
+.score-dot { background: #f8fafc; border-color: #cbd5e1; color: #334155; }
+.score-run:hover:not(:disabled) { background: #e1f4ec; border-color: #156247; }
+.score-four { background: #e0f2fe; border-color: #0284c7; color: #0369a1; }
+.score-six { background: #fef3c7; border-color: #d97706; color: #b45309; }
+
+.extra-btn {
+  height: 48px;
+  border-radius: 12px;
+  font-size: 0.88rem;
+  font-weight: 800;
+  border: 1.5px solid #b7c9be;
+}
+
+.extra-wide { background: #f3e8ff; border-color: #a78bfa; color: #5b21b6; }
+.extra-nb { background: #ffedd5; border-color: #fb923c; color: #c2410c; }
+.extra-bye { background: #ccfbf1; border-color: #2dd4bf; color: #0f766e; }
+.extra-pen { background: #f1f5f9; border-color: #94a3b8; color: #334155; }

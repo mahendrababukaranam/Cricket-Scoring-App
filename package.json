@@ -1,0 +1,20 @@
+{
+  "name": "cricket-score-calculator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cross-platform Cricket Score Calculator (Web, Android, iOS, Node.js API) sharing one MCC Laws of Cricket scoring engine.",
+  "workspaces": [
+    "packages/*",
+    "apps/api",
+    "apps/web"
+  ],
+  "scripts": {
+    "build:engine": "npm --workspace=@cricket/engine run build",
+    "test:engine": "npm --workspace=@cricket/engine test",
+    "test": "npm --workspace=@cricket/engine test",
+    "build:api": "npm --workspace=@cricket/api run build",
+    "dev:api": "npm --workspace=@cricket/api run dev",
+    "build:web": "npm --workspace=@cricket/web run build",
+    "dev:web": "npm --workspace=@cricket/web run dev"
+  }
+}

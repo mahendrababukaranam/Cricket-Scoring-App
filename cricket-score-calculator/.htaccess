@@ -1,0 +1,20 @@
+# PitchCalc - Apache Rules for InfinityFree Shared Hosting
+Options -Indexes
+
+# Block direct HTTP access to SQL dumps and internal PHP include files
+<FilesMatch "\.(sql|md|log)$">
+  Order allow,deny
+  Deny from all
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Prevent direct browser access to /includes/
+  RewriteRule ^includes/ - [F,L]
+
+  # Force HTTPS once SSL certificate is installed on InfinityFree
+  # (Uncomment these 2 lines after activating SSL in your Client Area)
+  # RewriteCond %{HTTPS} off
+  # RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+</IfModule>

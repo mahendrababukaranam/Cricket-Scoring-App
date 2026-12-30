@@ -1,0 +1,17 @@
+export const THEME = {
+  bg: '#f3f6f4',
+  surface: '#ffffff',
+  surfaceAlt: '#f8faf8',
+  border: '#d8e2dc',
+  text: '#102019',
+  muted: '#4b6358',
+  pitch950: '#062118',
+  pitch900: '#0b3325',
+  pitch700: '#156247',
+  pitch100: '#e1f4ec',
+  four: '#0284c7',
+  six: '#d97706',
+  wicket: '#dc2626',
+  extra: '#7c3aed',
+  bye: '#0f766e',
+};
